@@ -4,7 +4,7 @@ product_slug: omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom
 updated: '2026-12-11'
 outputs: geopackage,xsd,jsonschema
 scopes:
-- name: V1/collections/bopliktomraade
+- name: OGC-api features
   url: https://inndelinger.api.kartverket.no/v1
   generator: ogc_feature_api
   description: 'Datamodell for GeoJSON levert gjennom API '
