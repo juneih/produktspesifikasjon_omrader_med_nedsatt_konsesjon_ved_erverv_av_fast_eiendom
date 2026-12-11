@@ -1,0 +1,1 @@
+Produktspesifikasjonen beskriver _Områder med nedsatt konsesjon ved erverv av fast eiendom_ og er et homogent produkt. På grunn av ulike tekniske årsaker beskrives imidlertid 3 ulike datamodeller som egne omfang under kapitelet "Datainnhold og struktur" 
