@@ -2,7 +2,7 @@
 <sc:Model xmlns:sc="http://shapechange.net/model" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" encoding="UTF-8" scxmlProducer="ps.editor.actions" scxmlProducerVersion="1.0" xsi:schemaLocation="http://shapechange.net/model http://shapechange.net/resources/schema/ShapeChangeExportedModel.xsd">
  <sc:packages>
   <sc:Package>
-   <sc:name>v1-collections-bopliktomraade</sc:name>
+   <sc:name>ogc-api-features</sc:name>
    <sc:id>P1</sc:id>
    <sc:stereotypes>
     <sc:Stereotype>application schema</sc:Stereotype>
@@ -11,13 +11,13 @@
     <sc:TaggedValue>
      <sc:name>targetNamespace</sc:name>
      <sc:values>
-      <sc:Value>https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/1.0</sc:Value>
+      <sc:Value>https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/1.0</sc:Value>
      </sc:values>
     </sc:TaggedValue>
     <sc:TaggedValue>
      <sc:name>xmlns</sc:name>
      <sc:values>
-      <sc:Value>v1collectionsbopliktomraade</sc:Value>
+      <sc:Value>ogcapifeatures</sc:Value>
      </sc:values>
     </sc:TaggedValue>
     <sc:TaggedValue>
@@ -29,13 +29,13 @@
     <sc:TaggedValue>
      <sc:name>xsdDocument</sc:name>
      <sc:values>
-      <sc:Value>v1-collections-bopliktomraade.xsd</sc:Value>
+      <sc:Value>ogc-api-features.xsd</sc:Value>
      </sc:values>
     </sc:TaggedValue>
     <sc:TaggedValue>
      <sc:name>jsonDocument</sc:name>
      <sc:values>
-      <sc:Value>v1-collections-bopliktomraade.json</sc:Value>
+      <sc:Value>ogc-api-features.json</sc:Value>
      </sc:values>
     </sc:TaggedValue>
    </sc:taggedValues>
