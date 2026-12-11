@@ -2,6 +2,7 @@ metadataId: 49415185-d99f-4546-b976-18cfbf167827
 output_directory: produktspesifikasjon
 product_slug: omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom
 updated: '2026-12-11'
+outputs: geopackage,xsd,jsonschema
 scopes:
 - name: V1/collections/bopliktomraade
   url: https://inndelinger.api.kartverket.no/v1
