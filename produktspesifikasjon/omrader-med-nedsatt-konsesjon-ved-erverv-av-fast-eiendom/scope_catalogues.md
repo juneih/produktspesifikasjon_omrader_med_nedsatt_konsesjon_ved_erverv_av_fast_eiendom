@@ -1,12 +1,12 @@
-### Datamodell - V1/collections/bopliktomraade
+### Datamodell - OGC-api features
 
 
 
-<a href="v1-collections-bopliktomraade/v1-collections-bopliktomraade_feature_catalogue.png" title="Klikk for stor visning"><img src="v1-collections-bopliktomraade/v1-collections-bopliktomraade_feature_catalogue.png" alt="Datamodell V1/collections/bopliktomraade" style="max-width: 100%; height: auto;" /></a>
+<a href="ogc-api-features/ogc-api-features_feature_catalogue.png" title="Klikk for stor visning"><img src="ogc-api-features/ogc-api-features_feature_catalogue.png" alt="Datamodell OGC-api features" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "V1/collections/bopliktomraade" (diagram per pakke og objektkatalog)](v1-collections-bopliktomraade/objektkatalog.html)
+➡️ [Se full datamodell for omfang "OGC-api features" (diagram per pakke og objektkatalog)](ogc-api-features/objektkatalog.html)
 
 ### Datamodell - Bopliktområder - multiflate
 

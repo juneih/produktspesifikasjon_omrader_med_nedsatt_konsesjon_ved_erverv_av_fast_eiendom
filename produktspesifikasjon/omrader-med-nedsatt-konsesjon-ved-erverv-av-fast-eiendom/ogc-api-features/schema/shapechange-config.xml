@@ -2,8 +2,8 @@
 <ShapeChangeConfiguration xmlns="http://www.interactive-instruments.de/ShapeChange/Configuration/1.1" xmlns:xi="http://www.w3.org/2001/XInclude" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.interactive-instruments.de/ShapeChange/Configuration/1.1 https://shapechange.net/resources/schema/ShapeChangeConfiguration.xsd">
  <input id="INPUT">
   <parameter name="inputModelType" value="SCXML" />
-  <parameter name="inputFile" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/model.scxml" />
-  <parameter name="appSchemaNameRegex" value="^v1-collections-bopliktomraade$" />
+  <parameter name="inputFile" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/model.scxml" />
+  <parameter name="appSchemaNameRegex" value="^ogc-api-features$" />
   <parameter name="publicOnly" value="true" />
   <parameter name="checkingConstraints" value="disabled" />
   <parameter name="addTaggedValues" value="*" />
@@ -12,11 +12,11 @@
  </input>
  <log>
   <parameter name="reportLevel" value="INFO" />
-  <parameter name="logFile" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/log.xml" />
+  <parameter name="logFile" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/log.xml" />
  </log>
  <targets>
   <TargetXmlSchema class="de.interactive_instruments.shapechange.core.target.xmlschema.XmlSchema" mode="enabled" inputs="INPUT">
-   <targetParameter name="outputDirectory" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/xsd" />
+   <targetParameter name="outputDirectory" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/xsd" />
    <targetParameter name="defaultEncodingRule" value="sosi" />
    <targetParameter name="documentationTemplate" value="[[documentation]]" />
    <targetParameter name="documentationNoValue" value="" />
@@ -45,9 +45,9 @@
      </annotations>
     </JsonSchemaAnnotations>
    </advancedProcessConfigurations>
-   <targetParameter name="outputDirectory" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/jsonschema" />
+   <targetParameter name="outputDirectory" value="/home/runner/work/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/jsonschema" />
    <targetParameter name="jsonSchemaVersion" value="draft-07" />
-   <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade" />
+   <targetParameter name="jsonBaseUri" value="https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features" />
    <targetParameter name="entityTypeName" value="@type" />
    <targetParameter name="defaultEncodingRule" value="sosiJson" />
    <rules>

@@ -1,7 +1,7 @@
 {
   "$comment": "JSON Schema document created by ShapeChange - https://shapechange.net/",
   "$schema": "http://json-schema.org/draft-07/schema#",
-  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/v1collectionsbopliktomraade/v1-collections-bopliktomraade.json",
+  "$id": "https://skjema.geonorge.no/SOSI/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/ogcapifeatures/ogc-api-features.json",
   "definitions": {
     "Bopliktområde": {
       "description": "Områder med nedsatt konsesjonsgrense (boplikt) etter konsesjonsloven § 7, med tilhørende forskriftsreferanse og materielle vilkår.",

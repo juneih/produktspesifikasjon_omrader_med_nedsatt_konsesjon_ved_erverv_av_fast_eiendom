@@ -6,7 +6,7 @@
 
 
 
-<a href="v1-collections-bopliktomraade_feature_catalogue.png" title="Klikk for stor visning"><img src="v1-collections-bopliktomraade_feature_catalogue.png" alt="Datamodell V1/collections/bopliktomraade" style="max-width: 100%; height: auto;" /></a>
+<a href="ogc-api-features_feature_catalogue.png" title="Klikk for stor visning"><img src="ogc-api-features_feature_catalogue.png" alt="Datamodell OGC-api features" style="max-width: 100%; height: auto;" /></a>
 
 #### Bopliktområde
 

@@ -1,11 +1,11 @@
 ---
-title: "Områder med nedsatt konsesjon"
+title: "Områder med nedsatt konsesjon for erverv av fast eiendom"
 updated: "2026-12-11"
 organization: "Landbruksdirektoratet"
 logo: "https://register.geonorge.no/data/organizations/981544315_Landbruksdirektoratet_liten.png"
 ---
 
-# Produktspesifikasjon: Områder med nedsatt konsesjon
+# Produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 *Områder med nedsatt konsesjonsgrense er fastsatt med forskrift (nullgrenseforskrift). Dette er lokale regler som medfører at det er boplikt på eiendom som det etter konsesjonsloven i utgangspunktet ikke er boplikt på. Boplikten oppfylles ved at eier eller andre er registrerer seg som bosatt på eiendommen i Folkeregisteret. Formålet med slike forskrifter er å hindre at eiendommer som bør brukes til helårsbolig blir brukt til fritidsformål. Kommuner med nullgrenseforskrift har bestemt at reglene om konsesjonsfrihet uten boplikt helt eller delvis ikke gjelder.
 
@@ -37,11 +37,11 @@ Datasettet er en del av tjenester for digitalisering av konsesjonsavklaringer og
 - **Nord**: 72.0
 
 ## Om spesifikasjonen
-Denne produktspesifikasjonen beskriver datasettet_ Områder med nesatt konsesjon ved erverv vav fast eiendom_, og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
+Denne produktspesifikasjonen beskriver datasettet _Områder med nedsatt konsesjon ved erverv av fast eiendom_, og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
 ## Historikk
 
-Første versjon.
+Dette er første utkast til produkspesfikasjon, for innspill fra alle deltakende parter. 
 
 ## Endringslogg
 
@@ -55,7 +55,7 @@ Første versjon.
 > **Språk:** nor<br>
 > **Kontaktinformasjon:** Landbruksdirektoratet, [vibeke.godal@landbruksdirektoratet.no](mailto:vibeke.godal@landbruksdirektoratet.no)
 
-## Om produktet Områder med nedsatt konsesjon
+## Om produktet Områder med nedsatt konsesjon for erverv av fast eiendom
 
 
 > **Romlig representasjonstype:** Vektor<br>
@@ -93,7 +93,7 @@ Produktspesifikasjonen beskriver _Områder med nedsatt konsesjon ved erverv av f
 
 **Nivåbeskrivelse**: Gjelder hele datasettet. Hvis omfang ikke er oppgitt under en overskrift, gjelder teksten for hele datasettet og alle leveranser
 
-### V1/collections/bopliktomraade
+### OGC-api features
 
 **Nivå**: dataset
 
@@ -115,15 +115,15 @@ Produktspesifikasjonen beskriver _Områder med nedsatt konsesjon ved erverv av f
 
 
 
-### Datamodell - V1/collections/bopliktomraade
+### Datamodell - OGC-api features
 
 
 
-<a href="v1-collections-bopliktomraade/v1-collections-bopliktomraade_feature_catalogue.png" title="Klikk for stor visning"><img src="v1-collections-bopliktomraade/v1-collections-bopliktomraade_feature_catalogue.png" alt="Datamodell V1/collections/bopliktomraade" style="max-width: 100%; height: auto;" /></a>
+<a href="ogc-api-features/ogc-api-features_feature_catalogue.png" title="Klikk for stor visning"><img src="ogc-api-features/ogc-api-features_feature_catalogue.png" alt="Datamodell OGC-api features" style="max-width: 100%; height: auto;" /></a>
 
 
 
-➡️ [Se full datamodell for omfang "V1/collections/bopliktomraade" (diagram per pakke og objektkatalog)](v1-collections-bopliktomraade/objektkatalog.html)
+➡️ [Se full datamodell for omfang "OGC-api features" (diagram per pakke og objektkatalog)](ogc-api-features/objektkatalog.html)
 
 ### Datamodell - Bopliktområder - multiflate
 
@@ -168,13 +168,12 @@ Datasettet skal til enhver tid være oppdatert i henhold til vedtak etter Konses
 
 Denne varierer og følger både eiendomsgrenser og kommunegrenser i tillegg til digtaliserte grenser basert på kommunale vedtak. Egenskapen "harUsikkerAvgrensning" angir om bopliktområdets geometriske avgrensning er usikker og må vurderes manuelt i tråd med forskriften. 
 
-
 ## Logisk konsistens
 
-Datasettet har heleid geometri
+Datasettet har heleid geometri.
 **Nivå**: dataset
 
-**Kvalitetsmål**: SOSI produktspesifikasjon: Bopliktsområder
+**Kvalitetsmål**: SOSI produktspesifikasjon: Områder med nedsatt konsesjon for erverv av fast eiendom
 
 - **Beskrivende resultat**: Dataene er ikke vurdert iht produktspesifikasjonen
 
@@ -192,16 +191,16 @@ Oppdatering av datasettet utføres av kommuner og leveres til Kartverket for inn
 
 | Tjeneste | Endepunkt | Type | Format | Leveranseenheter |
 | --- | --- | --- | --- | --- |
-| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features |  | landsfiler |
+| OGC API-Features | [Lenke](https://inndelinger.api.kartverket.no/v1) | OGC:API-Features | GeoJSON | landsfiler |
 | GeoPackage: bopliktomrader-enkeltflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-enkeltflate/bopliktomrader-enkeltflate.gpkg) | Nedlasting | GPKG |  |
 | GeoPackage: bopliktomrader-multiflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-multiflate/bopliktomrader-multiflate.gpkg) | Nedlasting | GPKG |  |
-| GeoPackage: v1-collections-bopliktomraade | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/v1-collections-bopliktomraade.gpkg) | Nedlasting | GPKG |  |
+| GeoPackage: ogc-api-features | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/ogc-api-features.gpkg) | Nedlasting | GPKG |  |
 | GML/XSD-skjema: bopliktomrader-enkeltflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-enkeltflate/schema/xsd/INPUT/bopliktomrader-enkeltflate.xsd) | Nedlasting | XSD |  |
 | GML/XSD-skjema: bopliktomrader-multiflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-multiflate/schema/xsd/INPUT/bopliktomrader-multiflate.xsd) | Nedlasting | XSD |  |
-| GML/XSD-skjema: v1-collections-bopliktomraade | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/xsd/INPUT/v1-collections-bopliktomraade.xsd) | Nedlasting | XSD |  |
+| GML/XSD-skjema: ogc-api-features | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/xsd/INPUT/ogc-api-features.xsd) | Nedlasting | XSD |  |
 | JSON Schema: bopliktomrader-enkeltflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-enkeltflate/schema/jsonschema/INPUT/bopliktomraderenkeltflate/bopliktomrader-enkeltflate.json) | Nedlasting | JSON Schema |  |
 | JSON Schema: bopliktomrader-multiflate | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/bopliktomrader-multiflate/schema/jsonschema/INPUT/bopliktomradermultiflate/bopliktomrader-multiflate.json) | Nedlasting | JSON Schema |  |
-| JSON Schema: v1-collections-bopliktomraade | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/v1-collections-bopliktomraade/schema/jsonschema/INPUT/v1collectionsbopliktomraade/v1-collections-bopliktomraade.json) | Nedlasting | JSON Schema |  |
+| JSON Schema: ogc-api-features | [Lenke](https://raw.githubusercontent.com/juneih/produktspesifikasjon_omrader_med_nedsatt_konsesjon_ved_erverv_av_fast_eiendom/main/produktspesifikasjon/omrader-med-nedsatt-konsesjon-ved-erverv-av-fast-eiendom/ogc-api-features/schema/jsonschema/INPUT/ogcapifeatures/ogc-api-features.json) | Nedlasting | JSON Schema |  |
 
 ## Metadata
 
@@ -209,7 +208,7 @@ Oppdatering av datasettet utføres av kommuner og leveres til Kartverket for inn
 
 **Metadatastandardversjon**: 2003
 
-**Metadatadato**: 17.11.2026
+**Metadatadato**: 11.12.2026
 
 **språk**: nor
 
