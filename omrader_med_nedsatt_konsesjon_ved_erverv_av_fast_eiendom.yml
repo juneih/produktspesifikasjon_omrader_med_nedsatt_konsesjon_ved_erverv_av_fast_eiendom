@@ -6,16 +6,16 @@ scopes:
 - name: V1/collections/bopliktomraade
   url: https://inndelinger.api.kartverket.no/v1
   generator: ogc_feature_api
-  description: OGC API-Features fra Landbruksdirektoratet
+  description: 'Datamodell for GeoJSON levert gjennom API '
 - name: Bopliktområder - multiflate
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_20260101.xml
   generator: xmi
-  description: Datamodell (SOSI UML (XMI))
+  description: 'Datamodell som benyttes hvis en kan levere data med sammensatte flategeometrier (Multisurface) '
   package: EAPK_BB046F3C_C3F4_4266_8277_D3622DC5717F
   package_name: Bopliktsområder
 - name: Bopliktområder  - enkeltflate
   url: https://sosi.geonorge.no/svn/SOSI/SOSI%20Del%203/Landbruksdirektoratet/Bopliktsomr%C3%A5der_Innlesing_20260101.xml
   generator: xmi
-  description: Datamodell (SOSI UML (XMI))
+  description: 'Datamodell som benyttes hvis en ikke kan levere data med enkeltstående  flategeometrier (Surface) '
   package: EAPK_9BA2BD72_23AA_4538_BC50_65E4CFE07271
   package_name: Bopliktområder innlesing
