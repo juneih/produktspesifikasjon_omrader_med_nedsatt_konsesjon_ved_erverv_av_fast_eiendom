@@ -1,0 +1,3 @@
+Førstegangsetablering av datasettet ble utført av Asplan Viak og Landbruksdirektoratet.
+
+Oppdatering av datasettet utføres av kommuner og leveres til Kartverket for innlegging i Nasjonal inndelingsbase (NIBAS). Landbruksdirektoratet og Kartverket kvalitetssikrer nye oppdateringer i datasettet før innlegging i NIBAS. Kartverket distribuerer datasettet gjennom OGC API Features og kommunen kvalitetssikrer eventuelle oppdateringer. 
