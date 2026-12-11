@@ -1,8 +1,8 @@
-Denne produktspesifikasjonen beskriver datasettet_ Områder med nesatt konsesjon ved erverv vav fast eiendom_, og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
+Denne produktspesifikasjonen beskriver datasettet _Områder med nedsatt konsesjon ved erverv av fast eiendom_, og hvordan det skal forstås av brukere som skal lese, produsere eller utveksle data.
 
 ## Historikk
 
-Første versjon.
+Dette er første utkast til produkspesfikasjon, for innspill fra alle deltakende parter. 
 
 ## Endringslogg
 
